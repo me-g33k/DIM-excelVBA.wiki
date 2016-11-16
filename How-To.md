@@ -4,7 +4,7 @@ After you have exported both the Weapons and Armor from DIM to a local folder on
 
 `cd C:\Temp\Upload`
 
-The next step is to fix an issue with the special character in the Hakke foundary name. This small snippet of PowerShell does that.
+The next step is to fix an issue with the special character in the Häkke foundary name. This small snippet of PowerShell does that.
 
 `(Get-Content destinyWeapons.csv).replace('Ã¤', 'ä') | Set-Content destinyWeapons.csv`
 
